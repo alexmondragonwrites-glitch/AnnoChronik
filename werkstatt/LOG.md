@@ -1,5 +1,15 @@
 # Werkstatt-Log
 
+## 2026-12-17 – Vierter Lauf „Cerys Octavia“ angelegt (Claude)
+
+- Spieler: „Neue Figur“, das Dossier zu Cerys Octavia, zum Entwurf dann Wappen, Herrschaftsfarben und Wahlspruch mit „dann passt es“. Beides steht im Wortlaut in `lore/cerys-octavia.md`; der Adler mit der Schlange ersetzt den Schwan als Wappentier.
+- Angelegt mit `new-save.mjs`: `saves/vierter-lauf/` mit Figurenkanon, Wappen, Welt (Platzhalter), Steckbrief, Register, Tagebuch, Inseln, offenen Fragen und Quellen Q1 bis Q3; Portal, README, AGENTS, ARCHITECTURE, `docs/VIERTER-LAUF.md`.
+- Erscheinungsbild `data-farbe="smaragd"`, `data-stil="adler"`; neu `scripts/wappen.py` (Banner) und `wellenband()` in `ornamente.py`, beide eigene Zeichnungen. Im Inhaltsverzeichnis haben die Ziffern aller Chroniken etwas mehr Platz, weil „VIII“ an den Text stieß.
+- Im Anno-Monitor kennt `karte.py` jetzt `farbe_karte` aus `meta.json`: Cerys' Inseln im Marineblau ihres Banners, mit Test.
+- Geprüft: `validate-data.mjs` (4 Welten), `test-monitor-daten.py`, `test_karte.py`; Browser: Chronik, Karte und Portal ohne Konsolenfehler, ohne fremde Anfragen und ohne waagrechtes Scrollen; Bilder hell, dunkel und in 375 px angesehen.
+- Es fehlen: Spieleinstellungen, Kaiser, Praetoren.
+- Hochgeladen auf Freigabe („Ja, hochladen“): `d0eacdb`.
+
 ## 2026-11-15 – Kapitel II „Die Erlaubnis“ des dritten Laufs (Claude)
 
 - Spieler: „dann das nächste kapitel ich hab soweit gespielt das der kaiser mir die möglichkeit gegeben hat in andere provinzen also latium und ägyptus zu reisen.“ 25:16 bis 56:51 min (Stichtag „Aelwen 1“, von Hand gespeichert). Im Spielstand steht Aegyptus als Provinz, Latium noch nicht; das Spielprotokoll zeigt das Anlegen von Aegyptus um 9:42 Uhr.
