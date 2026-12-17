@@ -5,8 +5,9 @@ Wer etwas anfängt, trägt sich unter „In Arbeit“ ein (wer, seit wann, welch
 ## In Arbeit
 
 
-
 ## Zur Prüfung
+
+- **Kapitel I „Caer Octavia“, Cerys Octavia** (Claude, 17.12.2026): 0:00 bis 47:54 min, schließt mit den Anfängen der ersten Siedlung. Bericht, neun Tagebucheinträge, Randnotiz, Register `vierter-lauf-0001` bis `-0010`, Quellen Q4 bis Q6, Kartenstand I mit der Umbenennung Argantum → Caer Octavia. Dazu Welt (`lore/welt-cerys-octavia.md`), Steckbrief, Inselliste und Weltkennung `anno117-1797538169`. Online seit `44af41e`.
 
 - **Vierter Lauf: Cerys Octavia** (Claude, 17.12.2026): Dossier, Wappen und Wahlspruch vom Spieler, gebaut auf „dann passt es“: Chronik `saves/vierter-lauf/`, Kanon `lore/cerys-octavia.md`, `docs/VIERTER-LAUF.md`, `data-farbe="smaragd"` und `data-stil="adler"`, Banner aus `scripts/wappen.py`. Einstellungen, Kaiser, Praetoren und Weltkennung folgen mit der Partie. Online seit `d0eacdb`.
 

@@ -1,5 +1,15 @@
 # Werkstatt-Log
 
+## 2026-12-17 – Kapitel I „Caer Octavia“ des vierten Laufs (Claude)
+
+- Spieler: „so die ersten bescheidnenen anfänge sind gemacht“. 0:00 bis 47:54 min (Stichtag „Cerys Octavia 1“, von Hand gespeichert).
+- Welt aus dem Kopf des Spielstands gelesen und mit der Übersicht beim Einrichten abgeglichen: `lore/welt-cerys-octavia.md`, Abschnitte „Die Welt“ und „Steckbrief“, `meta.json`, Weltkennung in `data/monitor-sources.json`. Keine weiteren Praetoren. Zwei Bezeichnungen (Waldgröße, Schutz vor Zwischenfällen) sind offen und stehen nur in `STAND.md`.
+- Bericht mit Kennzahlen und Zeitachse, neun Tagebucheinträge, Randnotiz; Register `vierter-lauf-0001` bis `-0010`; neue Quellen Q4 (Welt), Q5 (Spielprotokoll und Bildschirmfotos), Q6 (Angabe des Spielers). Kartenstand I von `karte.py`, 17 von 19 Inseln entdeckt, dazu kleine Felseninseln.
+- Himmelsrichtungen im Tagebuch folgen der Spielkarte: Norden liegt auf unseren Karten oben rechts.
+- Im Anno-Monitor zählt der Leser jetzt auch leere Wohnhäuser; Spielstand-Version 82 (Spiel 3.0.2) ist geprüft.
+- Geprüft: `validate-data.mjs`, `test-monitor-daten.py`, Vorschau im Browser ohne Konsolenfehler.
+- Hochgeladen auf Freigabe („Ja, hochladen“): `44af41e`.
+
 ## 2026-12-17 – Vierter Lauf „Cerys Octavia“ angelegt (Claude)
 
 - Spieler: „Neue Figur“, das Dossier zu Cerys Octavia, zum Entwurf dann Wappen, Herrschaftsfarben und Wahlspruch mit „dann passt es“. Beides steht im Wortlaut in `lore/cerys-octavia.md`; der Adler mit der Schlange ersetzt den Schwan als Wappentier.
