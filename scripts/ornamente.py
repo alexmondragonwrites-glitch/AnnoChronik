@@ -1,4 +1,5 @@
-"""Ornamente der AnnoChronik als SVG-Masken erzeugen (römisch: Lorbeerkranz, Mäanderband; keltisch: Knotenring, Knotenband).
+"""Ornamente der AnnoChronik als SVG-Masken erzeugen (römisch: Lorbeerkranz, Mäanderband; keltisch: Knotenring, Knotenband;
+Wellenband für Cerys Octavia; ihr Banner zeichnet scripts/wappen.py).
 
 Die Seite färbt sie per Stylesheet ein (`mask-image`), deshalb sind sie hier einfarbig schwarz.
 Aufruf: py -3 scripts/ornamente.py
@@ -147,8 +148,17 @@ def knotenring() -> str:
             f'<g stroke-width="{_zahl(strich * 0.75)}">{rahmen}</g></g></svg>\n')
 
 
+def wellenband() -> str:
+    """Laufender Hund, das antike Wellenband, als Kachel (24 × 14), waagrecht zu wiederholen."""
+    return ('<svg xmlns="http://www.w3.org/2000/svg" width="24" height="14" viewBox="0 0 24 14">'
+            '<g fill="none" stroke="#000" stroke-linecap="round">'
+            '<path d="M-2 12.6C5 12.6 7.5 10.8 9.4 7.4C11.3 4 14 1.6 17.6 1.6C21 1.6 22.8 4 22.4 6.3C22 8.6 19.2 9.6 17.5 8.3'
+            'C16.2 7.2 16.7 5.2 18.3 5.2" stroke-width="1.7"/><path d="M-2 12.8H26" stroke-width="1.5"/></g></svg>\n')
+
+
 def main() -> int:
-    dateien = {"lorbeer.svg": lorbeer(), "maeander.svg": maeander(), "knotenband.svg": knotenband(), "knotenring.svg": knotenring()}
+    dateien = {"lorbeer.svg": lorbeer(), "maeander.svg": maeander(), "knotenband.svg": knotenband(), "knotenring.svg": knotenring(),
+               "wellenband.svg": wellenband()}
     for name, svg in dateien.items():
         (ASSETS / name).write_text(svg, encoding="utf-8")
     print(", ".join(dateien), "geschrieben")

@@ -1,0 +1,21 @@
+{
+  "id": "vierter-lauf",
+  "name": "Cerys Octavia",
+  "lauf": "Vierter Lauf",
+  "name_status": "vom Spieler festgelegt (Dossier vom 17.12.2026)",
+  "game": "Anno 117: Pax Romana",
+  "status": "laufend",
+  "started": "2026-12-17",
+  "description": "Chronik des vierten Laufs, erzählt im Tagebuch von Cerys Octavia.",
+  "protagonistin": {
+    "name": "Cerys Octavia",
+    "kanon": "lore/cerys-octavia.md"
+  },
+  "farbe": "smaragd",
+  "farbe_karte": "#1a3066",
+  "stil": "adler",
+  "monitor": {
+    "partie": "Cerys Octavia",
+    "world_id": null
+  }
+}

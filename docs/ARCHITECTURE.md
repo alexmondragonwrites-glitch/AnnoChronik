@@ -22,6 +22,7 @@ Ein Repository für beliebig viele Partien in Anno 117: Pax Romana, nach dem Vor
 │   ├── chronik.js              # Weltseite: Register, Zeile zu den Messdaten
 │   ├── portal.js               # Portal: Karten aus dem Weltregister
 │   ├── lorbeer.svg, maeander.svg   # Ornamente (scripts/ornamente.py); keltisch: knotenring.svg, knotenband.svg
+│   ├── adlerbanner.svg, wellenband.svg   # Cerys Octavia: Banner (scripts/wappen.py), Wellenband (scripts/ornamente.py)
 │   └── fonts/                  # EB Garamond, Cormorant (SIL OFL)
 ├── data/
 │   ├── worlds.json             # Weltregister
@@ -36,7 +37,8 @@ Ein Repository für beliebig viele Partien in Anno 117: Pax Romana, nach dem Vor
 │   ├── monitor_daten.py        # Verdichten und Datenschutzfilter (getestet in test-monitor-daten.py)
 │   ├── validate-data.mjs       # Datenprüfung
 │   ├── new-save.mjs            # neue Partie anlegen
-│   └── ornamente.py            # Lorbeer, Mäander, Knotenring und Knotenband als SVG
+│   ├── ornamente.py            # Lorbeer, Mäander, Knotenring, Knotenband und Wellenband als SVG
+│   └── wappen.py               # Banner von Cerys Octavia als SVG
 ├── docs/                       # ARCHITECTURE.md, MONITOR.md, <PARTIE>.md
 ├── .github/workflows/validate.yml
 └── AGENTS.md, CLAUDE.md, README.md, BRIEFING.md

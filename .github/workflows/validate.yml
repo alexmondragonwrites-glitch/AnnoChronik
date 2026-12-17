@@ -18,7 +18,7 @@ jobs:
           node --check assets/karte.js
           node --check scripts/validate-data.mjs
           node --check scripts/new-save.mjs
-          python3 -m py_compile scripts/monitor_daten.py scripts/publish-monitor.py scripts/test-monitor-daten.py scripts/ornamente.py
+          python3 -m py_compile scripts/monitor_daten.py scripts/publish-monitor.py scripts/test-monitor-daten.py scripts/ornamente.py scripts/wappen.py
       - name: Daten prüfen
         run: |
           node scripts/validate-data.mjs

@@ -120,7 +120,7 @@ main { max-width: var(--ac-mass); margin: 0 auto; padding: 0 1rem; }
 .ac-inhalt h2 { margin: 0 0 0.6rem; font: 600 0.95rem/1.3 var(--ac-titel); letter-spacing: 0.24em; text-transform: uppercase; color: var(--ac-bronze-text); text-align: center; }
 .ac-inhalt ol { list-style: none; margin: 0; padding: 0; columns: 2 14rem; column-gap: 2rem; }
 .ac-inhalt li { break-inside: avoid; padding: 0.15rem 0; }
-.ac-inhalt .ac-nr { display: inline-block; min-width: 2.4rem; font-family: var(--ac-titel); font-weight: 600; letter-spacing: 0.08em; color: var(--ac-bronze-text); font-variant-numeric: lining-nums; }
+.ac-inhalt .ac-nr { display: inline-block; min-width: 2.8rem; font-family: var(--ac-titel); font-weight: 600; letter-spacing: 0.08em; color: var(--ac-bronze-text); font-variant-numeric: lining-nums; }
 
 /* Abschnitte */
 .ac-abschnitt { margin: 0 0 3rem; scroll-margin-top: 1rem; }
@@ -222,7 +222,7 @@ a.ac-q:hover { border-color: var(--ac-bronze); }
 .ac-welt .ac-mehr { color: var(--ac-purpur); font-style: italic; margin-top: 0.8rem; }
 
 /* Kapitel: Kopf, Zeitachse im Bericht, Einträge und Formen des Tagebuchs (seit Kapitel I) */
-.ac-inhalt .ac-inhalt-kapitel { columns: auto; margin: 0.1rem 0 0.15rem 2.4rem; font-size: 0.98rem; font-style: italic; }
+.ac-inhalt .ac-inhalt-kapitel { columns: auto; margin: 0.1rem 0 0.15rem 2.8rem; font-size: 0.98rem; font-style: italic; }
 .ac-kapitel { margin: 2.8rem 0 0; scroll-margin-top: 1rem; }
 .ac-kapitel + .ac-kapitel { margin-top: 3.2rem; padding-top: 2.4rem; border-top: 1px solid var(--ac-line); }
 .ac-kapitel-kopf { text-align: center; margin: 0 0 1.2rem; }
@@ -400,6 +400,62 @@ a.ac-q:hover { border-color: var(--ac-bronze); }
   -webkit-mask-image: url("knotenring.svg");
   mask-image: url("knotenring.svg");
 }
+
+/* Smaragd ist die Palette von Cerys Octavia (vierter Lauf, lore/cerys-octavia.md): dunkles Smaragdgrün für Kopf, Fuß
+   und Tagebuch, Gold für Linien, Ornamente und Initialen. Kühler und heller als das Waldgrün des dritten Laufs. */
+:root[data-farbe="smaragd"] {
+  --ac-paper: #f3f4ec;        /* Perlmutt */
+  --ac-paper-2: #fbfbf6;
+  --ac-paper-3: #e0ebe3;      /* Tagebuch: ein Hauch Meergrün */
+  --ac-ink: #16241f;
+  --ac-ink-soft: #43564d;
+  --ac-terra: #05473b;        /* Smaragd: Kopf und Fuß */
+  --ac-terra-ink: #f8ecc4;
+  --ac-purpur: #04604d;       /* Smaragd an der Stelle von Purpur */
+  --ac-bronze: #b08518;       /* Gold: Linien, Rahmen, Ornamente */
+  --ac-bronze-text: #75560b;  /* Gold für kleine Schrift */
+  --ac-line: rgba(176, 133, 24, 0.45);
+  --ac-gold: #a27812;         /* Initialen */
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-farbe="smaragd"] {
+    --ac-paper: #071512;      /* Nachtmeer */
+    --ac-paper-2: #0c1e1a;
+    --ac-paper-3: #102a24;
+    --ac-ink: #eef0e2;
+    --ac-ink-soft: #b9c7b9;
+    --ac-terra: #04332a;
+    --ac-terra-ink: #f6e4ad;
+    --ac-purpur: #7fd6bb;
+    --ac-bronze: #dcb44a;
+    --ac-bronze-text: #e2bf63;
+    --ac-line: rgba(220, 180, 74, 0.38);
+    --ac-gold: #e6c05a;
+  }
+}
+:root[data-farbe="smaragd"] .ac-tagebuch > p:first-of-type::first-letter,
+:root[data-farbe="smaragd"] .ac-eintrag:not(.ac-eintrag--notiz):not(.ac-eintrag--rechnung) > p:first-of-type::first-letter { color: var(--ac-gold); }
+
+/* Adler (data-stil an <html>): das Banner von Cerys Octavia statt des Lorbeers, marineblau mit silbernem Adler
+   (scripts/wappen.py), und das antike Wellenband statt des Mäanders (scripts/ornamente.py). */
+:root[data-stil="adler"] .ac-maeander {
+  height: 14px;
+  -webkit-mask: url("wellenband.svg") center / 24px 14px round;
+  mask: url("wellenband.svg") center / 24px 14px round;
+}
+:root[data-stil="adler"] .ac-lorbeer {
+  width: min(17rem, 72vw);
+  aspect-ratio: 240 / 262;
+  margin: 1.2rem auto 1.4rem;
+  background: url("adlerbanner.svg") no-repeat center / contain;
+  -webkit-mask: none;
+  mask: none;
+  filter: drop-shadow(0 10px 14px rgba(5, 20, 30, 0.28));
+}
+.ac-titelblatt .ac-wahlspruch { margin: 1.1rem 0 0; font: 600 1.15rem/1.4 var(--ac-titel); letter-spacing: 0.16em; text-transform: uppercase; color: var(--ac-purpur); }
+.ac-kanon .ac-inschrift-zeile { text-align: center; margin: 1.1rem 0; }
+.ac-kanon .ac-inschrift-zeile b { display: block; font: 600 1.25rem/1.4 var(--ac-titel); letter-spacing: 0.16em; text-transform: uppercase; color: var(--ac-purpur); }
+.ac-titelblatt .ac-wahlspruch + p { margin: 0.1rem 0 0; font-style: italic; color: var(--ac-ink-soft); }
 
 /* Versalzeilen mit Versalziffern; Mediävalziffern bleiben dem Lesetext. Am Ende, weil die
    font-Kurzschreibweise oben die Ziffernart zurücksetzt. */

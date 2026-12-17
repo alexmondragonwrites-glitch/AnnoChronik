@@ -193,6 +193,39 @@ Der Spieler beginnt am 15.11.2026 eine dritte Partie mit einer neuen Figur. Doss
 - **Bilder:** Porträts und Wappen aus dem Spiel kommen nicht auf die Seite, auch keine Bildschirmfotos mit dem Kontonamen. Ob die Bilder aus dem Dossier (Porträt, Landschaft, Zeichen) auf die Seite dürfen, entscheidet der Spieler; bis dahin bleiben sie draußen.
 - Gebaut wird nach Freigabe dieses Abschnitts; hochladen nur mit Freigabe.
 
+## Vierter Lauf (Spieler, 17.12.2026)
+
+Der Spieler beginnt eine vierte Partie mit einer neuen Figur. Das Dossier hat er am 17.12.2026 gegeben; Welteinstellungen, Kaiser und Praetoren folgen. Freigegeben am selben Tag: Zum Entwurf gab der Spieler Wappen, Banner und Wahlspruch vor, „dann passt es“.
+
+| Frage | Stand |
+|---|---|
+| Figur | Cerys Octavia, 26 Jahre, aus Albion, aus einer romanisierten keltischen Händlerfamilie, Statthalterin von Albion seit 117 n. Chr.; Dossier des Spielers vom 17.12.2026 |
+| Titel | „Cerys Octavia · Vierter Lauf“ |
+| Aussehen | Smaragd und Gold als persönliche Farben, marineblaues Banner mit silbernem Adler und Schlange statt Lorbeer, Wellenband statt Mäander |
+| Wahlspruch | Numquam iterum serviam. – Niemals wieder werde ich dienen. |
+| Aelwen | Der dritte Lauf bleibt offen, solange der Spieler nichts anderes sagt; die Partien bleiben getrennt |
+
+- **Ordner** `saves/vierter-lauf/`, angelegt mit `scripts/new-save.mjs` (`--untertitel "Vierter Lauf" --figur "Cerys Octavia" --farbe smaragd --stil adler`). Partie-Ordner und Weltkennung kommen aus dem ersten Autosave der Karte, die der Spieler behält.
+- **Kanon:** `lore/cerys-octavia.md` im Wortlaut des Dossiers; `lore/welt-cerys-octavia.md`, sobald Einstellungen, Kaiser und Praetoren da sind.
+- **Aufbau** wie bei Aelwen: Figurenkanon, Welt, Steckbrief der Partie, Register, Tagebuch in Kapiteln nach Einschnitten, Inseln und Provinzen, offene Fragen, Quellen, Korrekturen, Messdaten, Karte je Kapitel. Dazu `docs/VIERTER-LAUF.md` und `werkstatt/vierter-lauf/STAND.md`.
+- **Erscheinungsbild:** `data-farbe="smaragd"` und `data-stil="adler"`. Dunkles Smaragdgrün für Kopf, Fuß und Tagebuch, Gold für Linien, Ornamente und Initialen, helles Perlmutt als Papier, dunkel ein „Nachtmeer“. Das Banner hängt als römisches Vexillum auf dem Titelblatt: in Blau ein silberner Adler, in den Fängen eine Schlange. Das Wellenband ist der antike „laufende Hund“. Beides ist selbst gezeichnet (`scripts/wappen.py`, `scripts/ornamente.py`). Ein erster Entwurf zeigte den goldenen Schwan aus dem Dossier; der Spieler hat das Wappentier durch den Adler ersetzt. Kontraste am 17.12.2026 gerechnet: Schrift mindestens 5,5 : 1, Initialen mindestens 3,2 : 1.
+- **Karte:** Cerys' Inseln im Marineblau des Banners (`farbe_karte` in `meta.json`); ein Praetor in ähnlicher Farbe bekommt auf ihren Karten eine andere.
+- **Bilder:** wie bisher keine Spielgrafik und keine Bildschirmfotos mit dem Kontonamen.
+
+**Regeln für die Figur** (ausführlich in `docs/VIERTER-LAUF.md`):
+
+1. Das Amt steht fest: Cerys ist von Beginn an Statthalterin von Albion. Das Jahr 117 nennt den Anfang, danach zählt die Spielzeit.
+2. „Die Goldene“ und „Herrin der Meere“ sind Beinamen, die sie anstrebt. Andere nennen sie erst so, wenn das Spiel einen Anlass liefert.
+3. Eigenes Imperium, Monumente und Dynastie sind Pläne. Nach außen ist Rom Partner; was sie wirklich vorhat, steht nur im Tagebuch.
+4. Ihre Haltung zu Sklaverei und Strafe gehört zu ihren Widersprüchen und wird als solcher erzählt, ohne Verklärung. Taten dieser Art kommen nur vor, wenn der Spieler sie vorgibt. Unschuldige Kinder zu töten kommt für sie nie infrage.
+5. Die junge Frau, die sie zurückließ, bleibt ohne Namen und ihr Schicksal offen, bis der Spieler etwas festlegt. Neue Beziehungen gibt ebenfalls er vor.
+6. Die Werte des Charakterprofils sind erzählerisch, keine Spielwerte.
+7. Stimme: Cerys liest Menschen und schreibt auf, was sie verraten; sie hat Sinn für Stoffe, Speisen, Licht und Farben; sie rechnet in Gewinn und Abhängigkeit. Antonia denkt an Wirkung und Ordnung, Aelwen führt knapp ihre Rechnung.
+
+**Offen im Dossier** (kommt unter „Offene Fragen“ der Chronik): woher der römische Name Octavia stammt; die Namen ihrer Eltern, des Händlers, des vorgesehenen Ehemanns und der jungen Frau; wie genau sie an das Amt kam; ihre Hauptstadt; die Tochter.
+
+**Vom Spieler noch:** Bildschirmfotos der Spieleinstellungen, der Kaiser und die Praetoren. Hochladen nur mit Freigabe.
+
 ## Offen
 
 - Steckbrief der Protagonistin (Spieler).

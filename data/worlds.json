@@ -30,5 +30,15 @@
     "status": "laufend",
     "started": "2026-11-15",
     "description": "Aelwen, verwitwete Keltin aus Albion, beginnt auf einer abgelegenen Insel, die Rom ihr überlassen hat; erzählt in ihrem Tagebuch, mit Update 3.0."
+  },
+  {
+    "id": "vierter-lauf",
+    "name": "Cerys Octavia",
+    "untertitel": "Vierter Lauf",
+    "path": "saves/vierter-lauf/",
+    "page": "chronik.html",
+    "status": "laufend",
+    "started": "2026-12-17",
+    "description": "Cerys Octavia, Händlertochter aus Albion, übernimmt im Jahre 117 die Statthalterschaft über ihre Heimat und träumt vom eigenen Reich; erzählt in ihrem Tagebuch."
   }
 ]
