@@ -10,7 +10,7 @@ Statische Website (GitHub Pages) mit Chroniken eigener Partien in Anno 117: Pax 
 4. Für den ersten Lauf: `werkstatt/erster-lauf/STAND.md`, `docs/ERSTER-LAUF.md` und der verbindliche Figurenkanon `lore/caesia-varilla.md`.
 5. Für den zweiten Lauf: `werkstatt/zweiter-lauf/STAND.md`, `docs/ZWEITER-LAUF.md` und der verbindliche Kanon `lore/antonia-corvina.md`, `lore/marcus-antonius-felix.md` und `lore/welt-antonia-corvina.md`.
 6. Für den dritten Lauf: `werkstatt/dritter-lauf/STAND.md`, `docs/DRITTER-LAUF.md` und der verbindliche Kanon `lore/aelwen.md` und `lore/welt-aelwen.md`.
-7. Für den vierten Lauf: `werkstatt/vierter-lauf/STAND.md`, `docs/VIERTER-LAUF.md` und der verbindliche Kanon `lore/cerys-octavia.md`.
+7. Für den vierten Lauf: `werkstatt/vierter-lauf/STAND.md`, `docs/VIERTER-LAUF.md` und der verbindliche Kanon `lore/cerys-octavia.md` und `lore/welt-cerys-octavia.md`.
 
 ## Kurzregeln
 

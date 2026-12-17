@@ -1,1 +1,114 @@
-[]
+[
+  {
+    "id": "vierter-lauf-0001",
+    "spielzeit_ms": 0,
+    "game_time_label": "vor Spielbeginn",
+    "recorded": "2026-12-17",
+    "kind": "fakt",
+    "category": "partie",
+    "chapter": 1,
+    "title": "Neue Partie angelegt.",
+    "description": "Partie „Cerys Octavia“ mit Kaiser Gnaeus Firmius Calidus und ohne weitere Praetoren. Start in Albion ohne eigene Insel, mit dem Flaggschiff „Dunstiger Schlummer“, 15.000 Denaren, 20 Brettern und 15 Waffen.",
+    "source": "Q3, Q4, Q5"
+  },
+  {
+    "id": "vierter-lauf-0002",
+    "spielzeit_ms": 187000,
+    "game_time_label": "um 3:07 min",
+    "recorded": "2026-12-17",
+    "kind": "fakt",
+    "category": "entscheidung",
+    "chapter": 1,
+    "title": "„Eine Unangenehme Bekanntschaft“.",
+    "description": "Begegnung mit Voada von den Scáthach. Zur Wahl standen: vereinbaren, Abstand zu halten, oder sie an Roms Herrschaft erinnern. Gewählt wurde „Vereinbaren, Abstand zu halten“; das gibt Voada einen Grund, Cerys zu mögen.",
+    "source": "Q3, Q5"
+  },
+  {
+    "id": "vierter-lauf-0003",
+    "spielzeit_ms": 655700,
+    "recorded": "2026-12-17",
+    "kind": "fakt",
+    "category": "begegnung",
+    "chapter": 1,
+    "title": "Prokurator Corvinus.",
+    "description": "Fabius Gemellus Corvinus stellt sich als Prokurator vor, begrüßt Cerys als neuen Praetor und sagt, dass Hilfe gebraucht wird.",
+    "source": "Q5"
+  },
+  {
+    "id": "vierter-lauf-0004",
+    "spielzeit_ms": 1969000,
+    "recorded": "2026-12-17",
+    "kind": "fakt",
+    "category": "erkundung",
+    "chapter": 1,
+    "title": "Albion umfahren.",
+    "description": "Bei 5:55 min sind in Albion 8 Inseln entdeckt, bei 27:27 min 22 und bei 32:49 min 23, darunter die Inseln von Voada, Corvinus und Manx sowie kleine Felseninseln.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0005",
+    "spielzeit_ms": 2280000,
+    "recorded": "2026-12-17",
+    "kind": "fakt",
+    "category": "insel",
+    "chapter": 1,
+    "title": "Die erste Insel.",
+    "description": "Cerys nimmt Argantum im Südosten von Albion in Besitz. Dort gibt es Gerste, Färberpflanzen, Ponys, Eisen und Kupfer.",
+    "source": "Q3, Q5"
+  },
+  {
+    "id": "vierter-lauf-0006",
+    "spielzeit_ms": 2341000,
+    "recorded": "2026-12-17",
+    "kind": "fakt",
+    "category": "betriebe",
+    "chapter": 1,
+    "title": "Holzfäller und Sägewerke.",
+    "description": "Ab 39:01 min zählt die Live-Messung zwei Holzfäller und zwei Sägewerke, ab 40:01 min eine Herzmuschelfarm und acht leere Wohnhäuser.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0007",
+    "spielzeit_ms": 2461000,
+    "recorded": "2026-12-17",
+    "kind": "fakt",
+    "category": "insel",
+    "chapter": 1,
+    "title": "Caer Octavia.",
+    "description": "Bei 40:01 min heißt die Insel noch Argantum, bei 41:01 min Caer Octavia; so hat der Spieler sie genannt.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0008",
+    "spielzeit_ms": 2521000,
+    "recorded": "2026-12-17",
+    "kind": "fakt",
+    "category": "bevoelkerung",
+    "chapter": 1,
+    "title": "Die ersten Wanderer.",
+    "description": "Bei 42:01 min wohnen 8 Wanderer auf Caer Octavia. 22 Wohnhäuser stehen, die Bretter im Lager sind verbraucht.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0009",
+    "spielzeit_ms": 2581000,
+    "recorded": "2026-12-17",
+    "kind": "fakt",
+    "category": "betriebe",
+    "chapter": 1,
+    "title": "Der Aalfänger.",
+    "description": "Ab 43:01 min steht auf Caer Octavia ein Aalfänger; bei 46:57 min sind Aale für die Wanderer zu 96 % erfüllt.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0010",
+    "spielzeit_ms": 2874000,
+    "recorded": "2026-12-17",
+    "kind": "fakt",
+    "category": "bevoelkerung",
+    "chapter": 1,
+    "title": "Spielstand „Cerys Octavia 1“.",
+    "description": "48 Wanderer in 30 Wohnhäusern, davon 6 noch leer; 10.867 Denare, Bilanz −157,86 je Minute. Seit der Messung bei 46:57 min steht auch ein Markt.",
+    "source": "Q3"
+  }
+]

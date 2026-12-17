@@ -3,6 +3,7 @@
   "name": "Cerys Octavia",
   "lauf": "Vierter Lauf",
   "name_status": "vom Spieler festgelegt (Dossier vom 17.12.2026)",
+  "name_im_spielstand": "Cerys Octavia",
   "game": "Anno 117: Pax Romana",
   "status": "laufend",
   "started": "2026-12-17",
@@ -11,11 +12,44 @@
     "name": "Cerys Octavia",
     "kanon": "lore/cerys-octavia.md"
   },
+  "welt": "lore/welt-cerys-octavia.md",
+  "kaiser": "Gnaeus Firmius Calidus",
+  "praetoren": [],
   "farbe": "smaragd",
   "farbe_karte": "#1a3066",
   "stil": "adler",
+  "game_version": "Update 3.0.2",
+  "welteinstellungen": {
+    "karten_layout": "Zufällig",
+    "inselgroesse": "Groß",
+    "fruchtbarkeiten_vorkommen": "Normal",
+    "bauplaetze": "Regulär",
+    "startflotte": "Flaggschiff",
+    "startinsel": "Keine",
+    "startwaren": "Gering",
+    "startkapital": "Gering",
+    "insel_arbeitskraefte": "Gering",
+    "kartenaufdeckung": "Bedeckt",
+    "karten_seed": 2772
+  },
+  "wirtschaft": {
+    "schwierigkeit": "Erfahren",
+    "warenverbrauch": "Hoch",
+    "siedlungskosten": "Mittel",
+    "grundsteuern": "Mittel",
+    "unterhaltskosten": "Mittel",
+    "inaktive_instandhaltung": "Hälfte",
+    "baukostenerstattung": "Hälfte",
+    "neupositionierung": "Gebührenpflichtig",
+    "zwischenfaelle": "Mittel"
+  },
   "monitor": {
     "partie": "Cerys Octavia",
-    "world_id": null
+    "world_id": "anno117-1797538169"
+  },
+  "erste_insel": {
+    "name": "Caer Octavia",
+    "name_im_spiel": "Argantum",
+    "provinz": "Albion"
   }
 }

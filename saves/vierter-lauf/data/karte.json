@@ -1,6 +1,107 @@
 {
   "schema": 1,
   "hinweis": "Von Anno-Monitor/karte.py erzeugt: je Kapitel ein Kartenstand nach dem letzten Spielstand vor dem Einschnitt. Umbenennungen trägt ein, wer ein Kapitel schreibt; sie gelten ab ab_ms.",
-  "umbenennungen": [],
-  "staende": []
+  "umbenennungen": [
+    {
+      "bereich": 8449,
+      "vorher": "Argantum",
+      "name": "Caer Octavia",
+      "ab_ms": 2461000,
+      "quelle": "vom Spieler im Spiel benannt, live ab 41:01 min (Kapitel I)"
+    }
+  ],
+  "staende": [
+    {
+      "id": "kapitel-1",
+      "kapitel": 1,
+      "titel": "Caer Octavia",
+      "von_ms": 0,
+      "bis_ms": 2874000,
+      "spielstand_ms": 2874000,
+      "aufgenommen": "2026-12-17",
+      "karten": [
+        {
+          "provinz": "Albion",
+          "bild": "images/karte/kapitel-1.webp",
+          "klein": "images/karte/kapitel-1-klein.webp",
+          "breite": 2054,
+          "hoehe": 2151,
+          "klein_breite": 1337,
+          "klein_hoehe": 1400,
+          "spieler": [
+            "Caer Octavia"
+          ],
+          "praetoren": [],
+          "dritte": [
+            {
+              "name": "Cnocnees",
+              "von": "Manx"
+            },
+            {
+              "name": "Klippenfurt",
+              "von": "Prokurator Corvinus"
+            },
+            {
+              "name": "Voada von den Scáthach",
+              "von": "Voada von den Scáthach"
+            }
+          ],
+          "frei": [
+            "Aquae Limes",
+            "Aquarium",
+            "Brigantium ",
+            "Caer Maelod",
+            "Cataracta",
+            "Faewynn",
+            "Gwaelodyke ",
+            "Iskaleith",
+            "Lindisfrome",
+            "Morringar",
+            "Muir Sinon",
+            "Natrixia",
+            "Temetywyll"
+          ],
+          "entdeckt": 17,
+          "inseln": 19,
+          "legende": [
+            {
+              "art": "besitz",
+              "text": "Cerys Octavia",
+              "farbe": "#1a3066"
+            },
+            {
+              "art": "dritte",
+              "text": "Händler und Piraten"
+            },
+            {
+              "art": "haus",
+              "text": "Wohnhaus",
+              "farbe": "#1a3066"
+            },
+            {
+              "art": "betrieb",
+              "text": "Betrieb, Lager"
+            },
+            {
+              "art": "strasse",
+              "text": "Straße"
+            },
+            {
+              "art": "fluss",
+              "text": "Fluss"
+            },
+            {
+              "art": "wald",
+              "text": "Wald"
+            },
+            {
+              "art": "unentdeckt",
+              "text": "noch nicht entdeckt"
+            }
+          ],
+          "beschreibung": "Karte von Albion zum Ende von Kapitel I: Cerys’ Insel Caer Octavia. Entdeckt sind 17 von 19 Inseln."
+        }
+      ]
+    }
+  ]
 }

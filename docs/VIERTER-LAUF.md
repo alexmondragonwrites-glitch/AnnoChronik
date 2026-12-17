@@ -9,7 +9,8 @@ Für Kapitel, Ereignisse und Entscheidungen, Tagebuch, Regeln aus dem Auftrag de
 | Datei | Inhalt |
 |---|---|
 | `saves/vierter-lauf/chronik.html` | Die Chronik: Titelblatt mit Banner und Wahlspruch, die Protagonistin, Wappen, die Welt, Steckbrief der Partie, Register, Tagebuch (Kapitel), Inseln und Provinzen, offene Fragen, Quellen, Korrekturen. Handgeschrieben. |
-| `lore/cerys-octavia.md` | Charakterdossier und Wappen des Spielers, verbindlicher Kanon. Ändert nur der Spieler oder eine Sitzung auf seinen Wunsch. Die Welt kommt als `lore/welt-cerys-octavia.md` dazu, sobald der Spieler sie vorgibt. |
+| `lore/cerys-octavia.md` | Charakterdossier und Wappen des Spielers, verbindlicher Kanon. Ändert nur der Spieler oder eine Sitzung auf seinen Wunsch. |
+| `lore/welt-cerys-octavia.md` | Einstellungen, Kaiser und Nachbarn der Partie, gelesen aus dem Spielstand. Was der Spieler dazu festlegt, geht vor. |
 | `saves/vierter-lauf/data/` | `meta.json`, `manifest.json`, `events.json` (Register, append-only), `karte.json`, später `monitor/` (Messdaten, von `scripts/publish-monitor.py`). |
 | `saves/vierter-lauf/karte.html`, `images/karte/` | Karte, je Kapitel ein Stand, von `karte.py` im Anno-Monitor (siehe `docs/KARTE.md`). |
 
@@ -32,7 +33,7 @@ Cerys liest Menschen und schreibt auf, was sie verraten. Sie hat Sinn für Stoff
 
 ## Die Welt
 
-Startprovinz ist laut Dossier Albion. Einstellungen, Kaiser und Praetoren gibt der Spieler noch vor. Was das Spiel über Kaiser und Praetoren schreibt, erscheint nur in eigenen Worten.
+Startprovinz ist Albion, ohne Startinsel; die erste Insel heißt Caer Octavia. Kaiser ist Gnaeus Firmius Calidus, weitere Praetoren gibt es keine (`lore/welt-cerys-octavia.md`). Was das Spiel über Kaiser, Händler und Piraten schreibt, erscheint nur in eigenen Worten.
 
 ## Erscheinungsbild
 
@@ -49,4 +50,4 @@ Spielgrafik (Porträts, Wappen aus der Praetorenwahl) und Bildschirmfotos mit de
 
 ## Anno-Monitor
 
-Weltkennung und Partie-Ordner kommen aus dem ersten Autosave der Karte, die der Spieler behält; bis dahin steht in `data/monitor-sources.json` der erwartete Name „Cerys Octavia“ ohne Kennung. Frühere Versuche werden nicht erzählt. Hochladen nur mit Freigabe des Spielers: `py -3 scripts/publish-monitor.py --save vierter-lauf`.
+Weltkennung `anno117-1797538169`, Partie-Ordner „Cerys Octavia“. Frühere Versuche werden nicht erzählt. Hochladen nur mit Freigabe des Spielers: `py -3 scripts/publish-monitor.py --save vierter-lauf`.
