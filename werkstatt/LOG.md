@@ -1,5 +1,13 @@
 # Werkstatt-Log
 
+## 2026-12-18 – Kapitel II „Schilfschuhe“ des vierten Laufs (Claude)
+
+- Spieler: „weiter gespielt und hab auch ein bild unbenannt.png hochgeladen …“ und „ich denke wir können ein bisschen über die ersten fortschritte erzählen oder?“. 47:54 bis 64:07 min, aufgenommen von 05:41 bis 05:59 Uhr; Einschnitt: Bilanz im Plus (63:41 min) und Kleiner Vicus.
+- Das Bild hat der Spieler direkt auf GitHub hochgeladen (`d2f4d7d`, `Unbenannt.png` im Hauptordner). Es trägt C2PA-Herkunftsangaben (erstellt mit ChatGPT), deren Kennungen die Datenschutzprüfung als Kontokennung meldet; persönliche Angaben stehen nicht darin. Deshalb liegt im Repo nur WebP (`saves/vierter-lauf/images/bilder/caer-octavia.webp` und `-klein.webp`), die Herkunft steht in Bildunterschrift und Q8. `Unbenannt.png` ist aus dem Hauptordner entfernt; im Verlauf von Git bleibt es.
+- Bericht mit Kennzahlen und Zeitachse, sechs Tagebucheinträge, Randnotiz; Register `vierter-lauf-0011` bis `-0020`; neue Quellen Q7 bis Q9; offene Frage zu Corvinus' Auftrag; Kartenstand II (24 Inseln entdeckt). `.ac-bildtafel` neu in `roemisch.css`.
+- Geprüft: `validate-data.mjs`, `test-monitor-daten.py`, Vorschau ohne Konsolenfehler.
+- Hochgeladen auf Freigabe („Ja, hochladen“): `6bd51ce`.
+
 ## 2026-12-17 – Kapitel I „Caer Octavia“ des vierten Laufs (Claude)
 
 - Spieler: „so die ersten bescheidnenen anfänge sind gemacht“. 0:00 bis 47:54 min (Stichtag „Cerys Octavia 1“, von Hand gespeichert).
