@@ -46,7 +46,7 @@ Startprovinz ist Albion, ohne Startinsel; die erste Insel heißt Caer Octavia. K
 
 ## Bilder
 
-Spielgrafik (Porträts, Wappen aus der Praetorenwahl) und Bildschirmfotos mit dem Kontonamen kommen nicht auf die Seite.
+Spielgrafik (Porträts, Wappen aus der Praetorenwahl) und Bildschirmfotos mit dem Kontonamen kommen nicht auf die Seite. Bilder, die der Spieler beisteuert, kommen nach `saves/vierter-lauf/images/bilder/` als WebP (groß und `-klein`), mit Bildunterschrift und Quelle; steht in der Datei, womit sie erstellt sind (etwa ChatGPT in den C2PA-Angaben), steht das dabei.
 
 ## Anno-Monitor
 

@@ -110,5 +110,116 @@
     "title": "Spielstand „Cerys Octavia 1“.",
     "description": "48 Wanderer in 30 Wohnhäusern, davon 6 noch leer; 10.867 Denare, Bilanz −157,86 je Minute. Seit der Messung bei 46:57 min steht auch ein Markt.",
     "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0011",
+    "spielzeit_ms": 2934000,
+    "recorded": "2026-12-18",
+    "kind": "fakt",
+    "category": "betriebe",
+    "chapter": 2,
+    "title": "Holz und Hanf.",
+    "description": "Bei 48:54 min stehen auf Caer Octavia drei Holzfäller, drei Sägewerke und der erste Hanfhof.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0012",
+    "spielzeit_ms": 2978000,
+    "recorded": "2026-12-18",
+    "kind": "fakt",
+    "category": "betriebe",
+    "chapter": 2,
+    "title": "Die Spinnerei.",
+    "description": "Ab 49:38 min steht eine Spinnerei; der Markt ist für 98 % der Wanderer erfüllt.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0013",
+    "spielzeit_ms": 3065000,
+    "game_time_label": "um 51:05 min",
+    "recorded": "2026-12-18",
+    "kind": "fakt",
+    "category": "entscheidung",
+    "chapter": 2,
+    "title": "„Ein Wanderer kniet im Dreck“.",
+    "description": "Zur Wahl standen: seine Schilfschuhe nehmen, seine Tuniken nehmen (400 Denare) oder sich gnädig zeigen (100 Denare). Gewählt wurde „Seine Schilfschuhe nehmen“; das brachte 20 Schilfschuhe.",
+    "source": "Q3, Q7"
+  },
+  {
+    "id": "vierter-lauf-0014",
+    "spielzeit_ms": 3131000,
+    "recorded": "2026-12-18",
+    "kind": "fakt",
+    "category": "betriebe",
+    "chapter": 2,
+    "title": "Schilf und Schuhe.",
+    "description": "Ab 52:11 min stehen ein Schilfschneider und ein Schuhweber; der Schuhweber arbeitet bis 55:09 min mit 0 %.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0015",
+    "spielzeit_ms": 3191000,
+    "recorded": "2026-12-18",
+    "kind": "fakt",
+    "category": "dienste",
+    "chapter": 2,
+    "title": "Die Sängerstube.",
+    "description": "Ab 53:11 min kosten öffentliche Dienste 22 statt 12 Denare je Minute; die Sängerstube ist bei 55:09 min zu 99 % erfüllt. Schilfschuhe sind bei 53:11 min zu 100 % erfüllt.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0016",
+    "spielzeit_ms": 3309000,
+    "recorded": "2026-12-18",
+    "kind": "fakt",
+    "category": "betriebe",
+    "chapter": 2,
+    "title": "Mehr Muscheln und Aale.",
+    "description": "Bei 55:09 min stehen eine zweite Herzmuschelfarm und ein zweiter Aalfänger.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0017",
+    "spielzeit_ms": 3509000,
+    "recorded": "2026-12-18",
+    "kind": "fakt",
+    "category": "auftrag",
+    "chapter": 2,
+    "title": "„Narben der Eroberung“.",
+    "description": "Im Spielstand steht ein Auftrag von Prokurator Corvinus: Bei einem Vorstoß gegen die Anführerin der Scáthach sind Männer umgekommen, der Senat verlangt, sie heimzubringen.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0018",
+    "spielzeit_ms": 3549000,
+    "recorded": "2026-12-18",
+    "kind": "fakt",
+    "category": "bedarf",
+    "chapter": 2,
+    "title": "Zu wenig Tuniken.",
+    "description": "Bei 59:09 min sind Tuniken nur noch zu 42 % erfüllt. Ein zweiter Hanfhof folgt bei 62:09 min, eine zweite Spinnerei bei 63:09 min; bei 64:07 min sind es 66 %.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0019",
+    "spielzeit_ms": 3821000,
+    "recorded": "2026-12-18",
+    "kind": "fakt",
+    "category": "bilanz",
+    "chapter": 2,
+    "title": "Erstmals im Plus.",
+    "description": "Im Spielstand bei 63:41 min steht die Bilanz bei +7,99 Denaren je Minute, die Kasse bei 7.322. Eine weitere Insel ist entdeckt, zusammen 24.",
+    "source": "Q3"
+  },
+  {
+    "id": "vierter-lauf-0020",
+    "spielzeit_ms": 3847400,
+    "recorded": "2026-12-18",
+    "kind": "fakt",
+    "category": "bevoelkerung",
+    "chapter": 2,
+    "title": "Spielstand „Cerys Octavia 1“.",
+    "description": "233 Wanderer in 66 Wohnhäusern, davon 4 noch leer; 7.330 Denare, Bilanz +25,39 je Minute. Das Spiel führt Caer Octavia als Kleinen Vicus.",
+    "source": "Q3"
   }
 ]

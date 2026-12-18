@@ -102,6 +102,98 @@
           "beschreibung": "Karte von Albion zum Ende von Kapitel I: Cerys’ Insel Caer Octavia. Entdeckt sind 17 von 19 Inseln."
         }
       ]
+    },
+    {
+      "id": "kapitel-2",
+      "kapitel": 2,
+      "titel": "Schilfschuhe",
+      "von_ms": 2874000,
+      "bis_ms": 3847400,
+      "spielstand_ms": 3847400,
+      "aufgenommen": "2026-12-18",
+      "karten": [
+        {
+          "provinz": "Albion",
+          "bild": "images/karte/kapitel-2.webp",
+          "klein": "images/karte/kapitel-2-klein.webp",
+          "breite": 2054,
+          "hoehe": 2151,
+          "klein_breite": 1337,
+          "klein_hoehe": 1400,
+          "spieler": [
+            "Caer Octavia"
+          ],
+          "praetoren": [],
+          "dritte": [
+            {
+              "name": "Cnocnees",
+              "von": "Manx"
+            },
+            {
+              "name": "Klippenfurt",
+              "von": "Prokurator Corvinus"
+            },
+            {
+              "name": "Voada von den Scáthach",
+              "von": "Voada von den Scáthach"
+            }
+          ],
+          "frei": [
+            "Aquae Limes",
+            "Aquarium",
+            "Brigantium ",
+            "Caer Maelod",
+            "Cataracta",
+            "Faewynn",
+            "Gwaelodyke ",
+            "Iskaleith",
+            "Lindisfrome",
+            "Morringar",
+            "Muir Sinon",
+            "Natrixia",
+            "Temetywyll"
+          ],
+          "entdeckt": 17,
+          "inseln": 19,
+          "legende": [
+            {
+              "art": "besitz",
+              "text": "Cerys Octavia",
+              "farbe": "#1a3066"
+            },
+            {
+              "art": "dritte",
+              "text": "Händler und Piraten"
+            },
+            {
+              "art": "haus",
+              "text": "Wohnhaus",
+              "farbe": "#1a3066"
+            },
+            {
+              "art": "betrieb",
+              "text": "Betrieb, Lager"
+            },
+            {
+              "art": "strasse",
+              "text": "Straße"
+            },
+            {
+              "art": "fluss",
+              "text": "Fluss"
+            },
+            {
+              "art": "wald",
+              "text": "Wald"
+            },
+            {
+              "art": "unentdeckt",
+              "text": "noch nicht entdeckt"
+            }
+          ],
+          "beschreibung": "Karte von Albion zum Ende von Kapitel II: Cerys’ Insel Caer Octavia. Entdeckt sind 17 von 19 Inseln."
+        }
+      ]
     }
   ]
 }
